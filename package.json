@@ -1,5 +1,5 @@
 {
-  "name": "storyblok-mcp",
+  "name": "@iflow-mcp/storyblok-mcp",
   "version": "1.0.0",
   "description": "MCP server for Storyblok integration",
   "type": "module",
